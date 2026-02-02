@@ -1,0 +1,17 @@
+body{
+  text-align: center;
+  /* background-image: url(bat.jpg); */
+}
+
+.btn{
+  height: 100px;
+  width: 100px;
+  border: none;
+  margin: 10px;
+  background-color: rgb(107, 196, 91);
+  cursor: pointer;
+}
+
+.bbs{
+  height: 85px;
+}
